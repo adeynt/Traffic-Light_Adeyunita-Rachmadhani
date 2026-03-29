@@ -8,6 +8,9 @@ Program dibuat menggunakan bahasa pemrograman Arduino berbasis C++ dengan pendek
 
 Simulasi ini bertujuan untuk memahami konsep dasar pengendalian LED menggunakan Arduino, penggunaan fungsi dalam pemrograman, serta penerapan logika sistem lampu lalu lintas sederhana pada persimpangan empat sisi.
 
+## Rangkaian Traffic Light
+<img width="1528" height="731" alt="Image" src="https://github.com/user-attachments/assets/a7c25b7f-8dc0-4eb6-b947-7fff1c10bcb0" />
+
 ## Komponen yang Digunakan
 - 1 Arduino Uno
 - 1 Breadboard
